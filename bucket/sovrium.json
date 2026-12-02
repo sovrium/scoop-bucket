@@ -1,15 +1,15 @@
 {
-  "version": "0.47.1",
+  "version": "0.48.2",
   "description": "Configuration-driven web application platform",
   "homepage": "https://sovrium.com",
   "license": "BUSL-1.1",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/sovrium/sovrium/releases/download/v0.47.1/sovrium-0.47.1-windows-x64.zip",
-      "hash": "sha256:037fb196b946ae846e95c3965e1d4610b3cd5b252bfe20a4d513885e1044c18e"
+      "url": "https://github.com/sovrium/sovrium/releases/download/v0.48.2/sovrium-0.48.2-windows-x64.zip",
+      "hash": "sha256:2c9d9bebc510bc6d5aef0bdc2f55cc739f90e5f377fb3b7391d696dfee9b3cb2"
     }
   },
-  "bin": "sovrium-windows-x64.exe",
+  "bin": [["sovrium-windows-x64.exe", "sovrium"]],
   "checkver": {
     "github": "https://github.com/sovrium/sovrium"
   },
